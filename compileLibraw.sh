@@ -37,9 +37,9 @@ if [ "${FORCE_LIBS:-0}" = "1" ] || [ ! -f libs/libraw.a ] || [ ! -f libs/liblcms
 	#-------------------------------------------------------------------------------
 	# 1) Download & Prepare LibRaw
 	#-------------------------------------------------------------------------------
-	echo -e "\n==> Cloning LibRaw from GitHub (0.22.1)..."
-	git clone --branch 0.22.1 --depth 1 https://github.com/LibRaw/LibRaw.git LibRawSource
-
+	echo -e "\n==> Cloning LibRaw from GitHub (HE/HE* support)..."
+git clone https://github.com/LibRaw/LibRaw.git LibRawSource
+git -C LibRawSource checkout 491ad23801bbe17be504cf8bf0285a398f83964f
 	pushd LibRawSource
 
 	echo -e "\n==> Generating configure script from configure.ac..."
